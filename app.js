@@ -73,7 +73,7 @@
   }
   function ticks(a) { return '<ul class="ticks">' + a.map(function (x) { return '<li>' + ic('check') + '<span>' + t(x) + '</span></li>'; }).join('') + '</ul>'; }
   function numList(a) { return '<ol class="num-list">' + a.map(function (x) { return '<li>' + t(x) + '</li>'; }).join('') + '</ol>'; }
-  function flag(c) { return '<img src="img/flag-' + c + '.svg" alt="" loading="lazy">'; }
+  function flag(c) { return '<img src="flag-' + c + '.svg" alt="" loading="lazy">'; }
 
   /* ---------- pages ---------- */
   var pages = {};
@@ -460,7 +460,7 @@
   /* ---------- render ---------- */
   var navItems = [['', L('Home', 'الرئيسية')], ['roadmap', L('Career Roadmap', 'المسار المهني')], ['residency', L('Residency & Training', 'الإقامة والتدريب')], ['resources', L('Clinical Resources', 'المصادر العلمية')], ['safety', L('Medication Safety', 'سلامة الأدوية')]];
   function lockup(cls) {
-    return '<a class="lockup ' + (cls || '') + '" href="#" aria-label="SSCP · Pediatric PSN"><img class="mark" src="img/sscp-mark.png" alt="SSCP" width="369" height="120"><span class="lk-t"><b>Saudi Society of Clinical Pharmacy</b><b class="ar" lang="ar" dir="rtl">الجمعية السعودية للصيدلة الإكلينيكية</b><span class="psn">Pediatric PSN<img src="img/psn-kids.png" alt="" width="198" height="40"></span></span></a>';
+    return '<a class="lockup ' + (cls || '') + '" href="#" aria-label="SSCP · Pediatric PSN"><img class="mark" src="sscp-mark.png" alt="SSCP" width="369" height="120"><span class="lk-t"><b>Saudi Society of Clinical Pharmacy</b><b class="ar" lang="ar" dir="rtl">الجمعية السعودية للصيدلة الإكلينيكية</b><span class="psn">Pediatric PSN<img src="psn-kids.png" alt="" width="198" height="40"></span></span></a>';
   }
   function topLevel(id) { return id.split('/')[0] === 'ksa' || id === 'usa' ? 'residency' : id.split('/')[0]; }
   function render() {
@@ -483,7 +483,7 @@
       : '<div class="pg"><a class="crumb" href="#' + (p.parent === 'home' ? '' : p.parent) + '">' + ic('back') + '<span>' + t(p.parent === 'home' ? L('Home', 'الرئيسية') : pages[p.parent].title) + '</span></a>' +
         '<h1 class="pt">' + t(p.title) + '</h1><span class="rule"></span><div class="card view">' + p.render() + '</div></div>';
 
-    var footer = '<footer class="ftr2"><div class="f2-in"><a href="#" class="f2-logo" aria-label="SSCP"><img src="img/sscp-pediatric-psn-logo.webp" alt="Saudi Society of Clinical Pharmacy — Pediatric PSN" width="870" height="449"></a>' +
+    var footer = '<footer class="ftr2"><div class="f2-in"><a href="#" class="f2-logo" aria-label="SSCP"><img src="sscp-pediatric-psn-logo.webp" alt="Saudi Society of Clinical Pharmacy — Pediatric PSN" width="870" height="449"></a>' +
       '<a class="f2-x" href="' + PSN.config.psnX + '" target="_blank" rel="noopener noreferrer"><span class="f2-xi">' + ic('x') + '</span><span class="f2-xt"><small>' + t(L('Follow us on X', 'تابعنا على X')) + '</small><b dir="ltr">' + PSN.config.psnHandle + '</b></span></a></div>' +
       '<div class="f2-bot">' + t(L('SSCP Pediatric Pharmacy Specialty Network · Educational use only', 'شبكة صيدلة الأطفال · الجمعية السعودية للصيدلة الإكلينيكية · للاستخدام التعليمي فقط')) + '</div></footer>';
 
